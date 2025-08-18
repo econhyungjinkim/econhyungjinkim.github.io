@@ -10,7 +10,7 @@ redirect_from:
 <span style="color:blue">Publications</span>
 ---
 
-- ["Estimating Switching Costs for Telecommunication Services and Bundles"*](https://www.tandfonline.com/doi/full/10.1080/00036846.2022.2030046) (with [Hyunchul Kim(skku)](https://hyunkimecon.github.io/)), Applied Economics 54(37) (2022): 4356-4373., [working paper version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3787321)
+- ["Estimating Switching Costs for Telecommunication Services and Bundles"*](https://www.tandfonline.com/doi/full/10.1080/00036846.2022.2030046) (with [Hyunchul Kim](skku)(https://hyunkimecon.github.io/)), Applied Economics 54(37) (2022): 4356-4373., [working paper version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3787321)
 
 <span style="color:blue">Working Papers</span>
 ---
