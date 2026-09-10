@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 
-My name is Hyungjin (Hyung-Jin) Kim, and Associate Fellow at [Korea Development Institute (KDI)](https://www.kdi.re.kr/eng/)
+My name is Hyungjin (Hyung-Jin) Kim, and Research Associate Fellow at [Korea Development Institute (KDI)](https://www.kdi.re.kr/eng/)
 
 I am interested in exploring questions at the intersection of Industrial Organization, Health Economics, and Machine Learning. I received my Ph.D. in Economics from the University of Pittsburgh. 
 
@@ -17,8 +17,8 @@ Please find my CV [here](https://www.dropbox.com/scl/fi/3115ihdkydrrqj4yoband/CV
 
 <h2>Research Interests</h2>
 
- <strong>Primary Field</strong>
- - Empirical Industrial Organization, Health Economics, and Machine Learning
+ <strong>Primary Fields</strong>
+ - Empirical Industrial Organization, Applied Microeconomics, Health Economics
 
- <strong>Secondary Field</strong>
- - Applied Microeconomics, Applied Econometrics
+ <strong>Research Intersts</strong>
+ - Innovation, R&D, Place-based Policies
