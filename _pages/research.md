@@ -15,7 +15,7 @@ redirect_from:
 <span style="color:blue">Working Papers</span>
 ---
 
--  ["Effects of Place-based Innovation Policies: Evidence from South Korea's R&D Special Zones"](assets/RnD_Kim_Lim.pdf) (with [Nayeon Lim](https://sites.google.com/view/nayeonlim/) ) *submitted*
+-  ["Effects of Place-based Innovation Policies: Evidence from South Korea's R&D Special Zones"](https://econhyungjinkim.github.io/assets/RnD_Kim_Lim.pdf) (with [Nayeon Lim](https://sites.google.com/view/nayeonlim/) ) *submitted*
 
 -  ["Rural Pharmacy Access and Competition: Static Games with Machine Learning"](https://www.dropbox.com/scl/fi/87rbv5kq5t2sxymz6acva/JMP_HJ_Kim.pdf?rlkey=fhs1hggnb6vmu2u9ncymn67u6&st=trc2nm10&dl=0)
 
