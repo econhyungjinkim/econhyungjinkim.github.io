@@ -15,7 +15,7 @@ I am interested in exploring questions at the intersection of Industrial Organiz
 
 Please find my CV [here](https://www.dropbox.com/scl/fi/3115ihdkydrrqj4yoband/CV_HJ_Kim.pdf?rlkey=7iy8c5wu03mzavgt6czom6i3d&dl=0).
 
-<h2>Research Interests</h2>
+<h2></h2>
 
  <strong>Primary Fields</strong>
  - Empirical Industrial Organization, Applied Microeconomics, Health Economics
