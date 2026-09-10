@@ -24,7 +24,7 @@ redirect_from:
 <span style="color:blue">Works in Progress</span>
 ---
 
--  ["Horizontal Merger and Post-Entry Market Structure: Evidence from Acquisition in the Retail Pharmacy Market"] (with [Arie Beresteanu](https://sites.pitt.edu/~arie/))
+-  "Horizontal Merger and Post-Entry Market Structure: Evidence from Acquisition in the Retail Pharmacy Market" (with [Arie Beresteanu](https://sites.pitt.edu/~arie/))
 ---
 
 
