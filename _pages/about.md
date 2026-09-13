@@ -23,4 +23,4 @@ Please find my CV [here](https://www.dropbox.com/scl/fi/3115ihdkydrrqj4yoband/CV
  <strong>Research Interests</strong>
  - Innovation, R&D, Place-based Policies
 
-E-mail: hyungjinkim.research@gmail.com
+E-mail: hyungjinkim.research@gmail.com or jin.kim@kdi.re.kr
