@@ -16,9 +16,10 @@ redirect_from:
 ---
 
 -  ["Effects of Place-based Innovation Policies: Evidence from South Korea's R&D Special Zones"](https://econhyungjinkim.github.io/assets/RnD_Kim_Lim.pdf) (with [Nayeon Lim](https://sites.google.com/view/nayeonlim/) )
-  - <small>Presented at: Conference LEWG (2026), , SAMS(2026), KASIO(2026) MEG(2026).</small>
+- <span style="font-size: 0.85em;">Presented at: LEWG (2026), SAMS (2026), KASIO (2026), MEG (2026).</span>
 
--  "The Unintended Consequences of Repeated R&D Subsidies: Evidence from South Korea" (with [Sueyoul Kim](https://sueyoul-econ.github.io/)
+
+-  "The Unintended Consequences of Repeated R&D Subsidies: Evidence from South Korea" (with [Sueyoul Kim](https://sueyoul-econ.github.io/))
 
 -  ["Rural Pharmacy Access and Competition: Static Games with Machine Learning"](https://www.dropbox.com/scl/fi/87rbv5kq5t2sxymz6acva/JMP_HJ_Kim.pdf?rlkey=fhs1hggnb6vmu2u9ncymn67u6&st=trc2nm10&dl=0)
 
