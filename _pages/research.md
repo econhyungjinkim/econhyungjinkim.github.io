@@ -15,18 +15,10 @@ redirect_from:
 <span style="color:blue">Working Papers</span>
 ---
 
-<ul>
-  <li>
-    <a href="https://econhyungjinkim.github.io/assets/RnD_Kim_Lim.pdf">"Effects of Place-based Innovation Policies: Evidence from South Korea's R&D Special Zones"</a>
-    (with <a href="https://sites.google.com/view/nayeonlim/">Nayeon Lim</a>)
+- ["Effects of Place-based Innovation Policies: Evidence from South Korea's R&D Special Zones"](https://econhyungjinkim.github.io/assets/RnD_Kim_Lim.pdf) (with [Nayeon Lim](https://sites.google.com/view/nayeonlim/))
+    - <span style="font-size: 0.85em;">Presented at: LEWG (2026), SAMS (2026), KASIO (2026), MEG (2026).</span>
 
-    <ul style="padding-left: 2em; margin-top: 0.4em; list-style-type: circle;">
-      <li style="font-size: 0.85em;">
-        Presented at: LEWG (2026), SAMS (2026), KASIO (2026), MEG (2026).
-      </li>
-    </ul>
-  </li>
-</ul>
+- "The Unintended Consequences of Repeated R&D Subsidies: Evidence from South Korea" (with [Sueyoul Kim](https://sueyoul-econ.github.io/))
 
 
 -  "The Unintended Consequences of Repeated R&D Subsidies: Evidence from South Korea" (with [Sueyoul Kim](https://sueyoul-econ.github.io/))
